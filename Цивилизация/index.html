@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эволюция цивилизаций</title>
+    <meta name="description" content="Образовательный сайт о понятии цивилизации и ее основных типах.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1>Что такое Цивилизация?</h1>
+            <p class="subtitle">
+                <strong>Цивилизация</strong> — это стадия развития человеческого общества, характеризующаяся существованием социальных классов, письменности, городов и государства. Это сложная система, объединяющая экономику, культуру, технологии и социальные институты.
+            </p>
+            <div class="scroll-indicator">
+                <span>Изучить этапы</span>
+                <div class="arrow-down"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="types-section" id="types">
+            <div class="container">
+                <h2>Типы цивилизаций</h2>
+                <div class="cards-grid">
+                    
+                    <!-- Традиционная -->
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="images/traditional.png" alt="Традиционная цивилизация">
+                        </div>
+                        <div class="card-content">
+                            <h3>Традиционная (Аграрная)</h3>
+                            <p>Общество, основанное на сельском хозяйстве, ручном труде и строгих традициях. Экономический рост крайне медленный.</p>
+                            <ul class="features">
+                                <li><span>🌾</span> Земля — главная ценность</li>
+                                <li><span>🛠️</span> Ручной труд</li>
+                                <li><span>👑</span> Сословная иерархия</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Индустриальная -->
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="images/industrial.png" alt="Индустриальная цивилизация">
+                        </div>
+                        <div class="card-content">
+                            <h3>Индустриальная</h3>
+                            <p>Эпоха машин, фабрик и массового производства. Стремительный рост городов и развитие капитализма.</p>
+                            <ul class="features">
+                                <li><span>⚙️</span> Капитал — главная ценность</li>
+                                <li><span>🏭</span> Машинное производство</li>
+                                <li><span>🏙️</span> Урбанизация</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Постиндустриальная -->
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="images/post_industrial.png" alt="Постиндустриальная цивилизация">
+                        </div>
+                        <div class="card-content">
+                            <h3>Постиндустриальная (Информационная)</h3>
+                            <p>Общество, где ключевую роль играют знания, информация и сфера услуг. Развитие высоких технологий и сетей.</p>
+                            <ul class="features">
+                                <li><span>💡</span> Информация — главная ценность</li>
+                                <li><span>💻</span> Автоматизация и ИИ</li>
+                                <li><span>🌐</span> Глобализация</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="comparison-section">
+            <div class="container">
+                <h2>Сравнительная таблица</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Критерий</th>
+                                <th>Традиционная</th>
+                                <th>Индустриальная</th>
+                                <th>Постиндустриальная</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Критерий"><strong>Экономика</strong></td>
+                                <td data-label="Традиционная">Сельское хозяйство, натуральный обмен</td>
+                                <td data-label="Индустриальная">Промышленность, массовое производство</td>
+                                <td data-label="Постиндустриальная">Сфера услуг, экономика знаний</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Критерий"><strong>Технологии</strong></td>
+                                <td data-label="Традиционная">Простые орудия, мускульная сила</td>
+                                <td data-label="Индустриальная">Паровые двигатели, конвейер</td>
+                                <td data-label="Постиндустриальная">Компьютеры, интернет, биотехнологии</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Критерий"><strong>Общество</strong></td>
+                                <td data-label="Традиционная">Сословия, низкая мобильность</td>
+                                <td data-label="Индустриальная">Классы, высокая мобильность</td>
+                                <td data-label="Постиндустриальная">Профессионалы, сетевые структуры</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="diagram-section">
+            <div class="container">
+                <h2>Схема развития</h2>
+                <p class="diagram-desc">Наведите на узлы, чтобы увидеть, что стало катализатором перехода на следующий этап.</p>
+                
+                <div class="timeline" id="interactive-timeline">
+                    <div class="timeline-node" data-info="Основа: неолитическая революция (переход к земледелию).">
+                        <div class="node-icon">🌱</div>
+                        <div class="node-label">Аграрная</div>
+                    </div>
+                    
+                    <div class="timeline-connection">
+                        <div class="trigger" data-info="Промышленная революция (XVIII - XIX вв.), изобретение парового двигателя.">⚙️ Трансформация</div>
+                    </div>
+
+                    <div class="timeline-node" data-info="Основа: массовое производство и урбанизация.">
+                        <div class="node-icon">🏭</div>
+                        <div class="node-label">Индустриальная</div>
+                    </div>
+
+                    <div class="timeline-connection">
+                        <div class="trigger" data-info="Научно-техническая революция (середина XX в.), развитие электроники и ЭВМ.">💻 Трансформация</div>
+                    </div>
+
+                    <div class="timeline-node" data-info="Основа: генерация и обработка информации, сфера услуг.">
+                        <div class="node-icon">🌐</div>
+                        <div class="node-label">Информационная</div>
+                    </div>
+                </div>
+
+                <div id="tooltip" class="tooltip hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Образовательный проект для студентов. © 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
